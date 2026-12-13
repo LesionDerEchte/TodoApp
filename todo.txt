@@ -3,3 +3,4 @@
 3. Git Befehle lernen [mittel]
 4. Kaffee trinken [niedrig]
 5. Fuer Pruefung lernen [hoch]
+6. Zwischengeparkte Aufgabe
