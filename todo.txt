@@ -1,3 +1,5 @@
 1. Einkaufen gehen [hoch]
 2. SE Uebung 4 machen [hoch]
 3. Git Befehle lernen [mittel]
+4. Kaffee trinken [niedrig]
+5. Fuer Pruefung lernen [hoch]
