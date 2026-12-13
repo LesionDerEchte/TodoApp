@@ -5,3 +5,4 @@
 5. Fuer Pruefung lernen [hoch]
 6. Zwischengeparkte Aufgabe
 7. Aenderung direkt auf GitHub
+8. Lokale Aenderung nach dem Pull
