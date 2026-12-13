@@ -1,0 +1,2 @@
+Filter-Funktion hinzugefuegt
+Filter nach Prioritaet ergaenzt
