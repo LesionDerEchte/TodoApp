@@ -4,3 +4,4 @@
 4. Kaffee trinken [niedrig]
 5. Fuer Pruefung lernen [hoch]
 6. Zwischengeparkte Aufgabe
+7. Aenderung direkt auf GitHub
