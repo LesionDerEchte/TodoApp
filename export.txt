@@ -1,1 +1,2 @@
 Export-Funktion hinzugefuegt
+CSV-Export unterstuetzt
